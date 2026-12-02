@@ -84,3 +84,13 @@ html{scroll-behavior:smooth}body{cursor:crosshair}.progress-line{position:fixed;
 @keyframes clean-slate{0%{transform:rotate(0)}40%,65%{transform:rotate(-34deg)}85%,100%{transform:rotate(0)}}
 @keyframes clean-play{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.cinema-layered .film-lid,.cinema-layered .film-play{animation:none!important;opacity:1;transform:none}}
+
+/* Compact portfolio thumbnails; original preview and storage unchanged. */
+.gallery{grid-template-columns:repeat(5,minmax(0,250px));gap:20px 15px;align-items:start;justify-content:start}
+.gallery-card,.gallery-card:nth-child(even){margin-top:0;min-width:0}
+.gallery-image{aspect-ratio:auto;height:auto;max-height:280px;aspect-ratio:5/6}
+.gallery-image img{object-fit:contain;display:block}
+.gallery-meta{padding-top:8px}.gallery-meta h3{font-size:15px;margin:5px 0;overflow-wrap:anywhere}.gallery-meta small{font-size:9px;letter-spacing:1px}
+@media(max-width:1100px){.gallery{grid-template-columns:repeat(4,minmax(0,250px))}}
+@media(max-width:800px){.gallery{grid-template-columns:repeat(3,minmax(0,250px))}}
+@media(max-width:540px){.gallery{grid-template-columns:repeat(2,minmax(0,250px));gap:14px 10px}}
