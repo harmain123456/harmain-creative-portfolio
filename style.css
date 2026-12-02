@@ -86,7 +86,7 @@ html{scroll-behavior:smooth}body{cursor:crosshair}.progress-line{position:fixed;
 @media(prefers-reduced-motion:reduce){.cinema-layered .film-lid,.cinema-layered .film-play{animation:none!important;opacity:1;transform:none}}
 
 /* Compact portfolio thumbnails; original preview and storage unchanged. */
-.gallery{grid-template-columns:repeat(5,minmax(0,250px));gap:20px 15px;align-items:start;justify-content:start}
+.gallery{grid-template-columns:repeat(5,minmax(0,250px));gap:20px 15px;align-items:start;justify-content:center}
 .gallery-card,.gallery-card:nth-child(even){margin-top:0;min-width:0}
 .gallery-image{aspect-ratio:auto;height:auto;max-height:280px;aspect-ratio:5/6}
 .gallery-image img{object-fit:contain;display:block}
