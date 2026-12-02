@@ -31,3 +31,6 @@ Premium animated React + Vite portfolio with Supabase-powered image gallery and 
 - Gallery starts empty intentionally: no fabricated client work.
 - Admin access is secured by Supabase Auth and email-based RLS policies, not just by hiding the login button.
 - This is a production-oriented starter, not a guarantee of fully audited security. Before a public launch, review Supabase policies and authentication settings.
+
+## Cinematic redesign
+The hero uses an original generated concept artwork, not a screenshot of a functional UI. The miniature projects within the artwork are decorative concepts; actual uploaded work remains in the Supabase gallery. Existing Supabase settings and database should be reused rather than recreated. The homepage CTA opens the real project gallery; no showreel video was supplied. The hero image is bundled locally.
